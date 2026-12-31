@@ -1,0 +1,12 @@
+import{a as c}from"./parte-LX47PSXU.js";import{b as m}from"./parte-B7CUGV4X.js";var $=m(c(),1),s=a=>String(a??"").replace(/[&<>"]/g,p=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[p]),l=a=>`<p><b>Credos:</b> ${a.creeds.map(p=>`${s(p.word.replace(/ \(.*/,""))} <i>(${p.take?"aceita":"nega"})</i>`).join(" e ")}. <b>Orgulho:</b> ${s(a.pride)}.</p>`;function n(a,{full:p=!0}={}){let r=a.gender==="f"?"Mulher":"Homem";if(a.kind==="sw"){let t=a.sheet.sw,i=Object.entries(t.classes).filter(e=>e[1]).map(([e,o])=>`${$.default.CLASSES[e].name} ${o}`).join(", ");return`<div class="npc"><h3>${s(a.name)}</h3><p class="sub">${s(a.race)} \xB7 ${r} \xB7 ${s(a.role)} n\xEDvel ${a.level} \xB7 nascimento: ${s(a.bg)}</p>
+      <div class="nums">${[["PV",a.stats.hpMax],["PM",a.stats.mpMax],["Precis\xE3o",a.stats.acc],["Esquiva",a.stats.eva],["Defesa",a.stats.def],["Vontade",a.stats.will]].map(([e,o])=>`<span><small>${e}</small><b>${o??0}</b></span>`).join("")}</div>
+      <p><b>Classes:</b> ${s(i)}</p><p><b>Golpes:</b> ${s(t.feats.map(e=>e.name).join(", ")||"nenhum")}${t.featsAuto?`, ${s(t.featsAuto)}`:""}</p>
+      <p><b>Equipamento:</b> ${s([...t.weapons.map(e=>e.name),...t.armor.map(e=>e.name),t.items,...t.consumables.map(e=>`${e.name} \xD7${e.qty}`)].filter(Boolean).join(", "))} \xB7 ${t.money} G</p>
+      ${l(a.persona)}<p><b>Detalhe marcante:</b> ${s(a.trait)}</p>
+      ${p?`<details><summary>Como foi criado</summary><ul>${a.log.map(e=>`<li>${s(e)}</li>`).join("")}</ul></details>`:""}</div>`}return a.kind==="town"?`<div class="npc"><h3>${s(a.name)}</h3><p class="sub">${s(a.race)} \xB7 ${r} \xB7 ${s(a.job)}</p>
+      <p><b>Per\xEDcias de trabalho:</b> ${a.skills.map(t=>`${s(t.name)} ${t.lv}`).join(", ")} <i>(n\xEDvel ${a.skills[0].lv}: ${s(a.tier)})</i></p>
+      ${l(a.persona)}<p><b>Detalhe marcante:</b> ${s(a.trait)}</p>
+      ${p?'<p class="hint">Sem classes de aventureiro (Raxia Life p. 110). Nos testes da profiss\xE3o, usa a per\xEDcia de trabalho; se precisar lutar, o mestre pode dar classes.</p>':""}</div>`:`<div class="npc"><h3>${s(a.name)}</h3><p class="sub">${s(a.ancestry)} \xB7 ${r} \xB7 ${s(a.job)}</p>
+      <p><b>Jeito:</b> ${s(a.persona.join(" e "))}. <b>Quer:</b> ${s(a.want)}. <b>Segredo:</b> ${s(a.secret)}.</p>
+      <p><b>Detalhe marcante:</b> ${s(a.trait)}</p>
+      <div class="nums">${[["For\xE7a",a.stats.n],["PV",a.stats.hpMax],["Ataque",`+${a.stats.atk}`],["Defesa",a.stats.ca],["Dano",a.stats.dmg]].map(([t,i])=>`<span><small>${t}</small><b>${s(i)}</b></span>`).join("")}</div></div>`}export{n as a};

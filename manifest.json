@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "Mesa Viva",
-  "description": "Monstros de Sword World 2.5 (Core I a III e Monstrous Lore), gerador de encontros e de NPCs. Conecta com o Encontro.",
+  "description": "Monstros de Sword World 2.5 (Core, Monstrous Lore, Battle Mastery, Abyss Breaker, Arcane Relic), gerador de encontros e NPCs.",
   "icon": "/sw-owlbear-bestiario/logo.png",
   "action": {
     "title": "Bestiário",

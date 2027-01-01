@@ -1,1 +1,0 @@
-import{a as t}from"./parte-KDAJWSYV.js";var i="br.mesaviva.monstro/ficha-janela";async function o(e){let a=await t.viewW().catch(()=>1200);await t.openModal({id:i,url:`/sheet.html?${e}`,...a<820?{fullScreen:!0}:{width:Math.min(980,a-60),height:860}})}export{o as a};

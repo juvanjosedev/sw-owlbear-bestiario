@@ -1,0 +1,1 @@
+import{a as t}from"./parte-KDAJWSYV.js";var o="/sw-owlbear-bestiario/";var i="br.mesaviva.monstro/ficha-janela";async function h(a){let e=await t.viewW().catch(()=>1200);await t.openModal({id:i,url:`${o}sheet.html?${a}`,...e<820?{fullScreen:!0}:{width:Math.min(980,e-60),height:860}})}export{o as a,h as b};

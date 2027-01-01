@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "Mesa Viva",
-  "description": "Fichas de monstro de Sword World 2.5 com as criaturas dos Core I, II e III e um gerador de encontros. Conecta com a batalha do Encontro.",
+  "description": "Monstros de Sword World 2.5 dos Core I a III, gerador de encontros e de NPCs. Conecta com a batalha do Encontro.",
   "icon": "/sw-owlbear-bestiario/logo.png",
   "action": {
     "title": "Bestiário",
